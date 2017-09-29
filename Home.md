@@ -10,16 +10,16 @@ Method for Predicting failures in Equipment using Sensor data. Sensors mounted o
 Emerging Tech
 
 # Introduction  
-Change Point detection involves collating statistics on Time series data and identify if a Change point has occurred. Core building blocks would include computing Statistical parameters from the Time series data, which compares a Previous dataset of a certain Time range in the past with the Current Series in a recent Time range. Statistical comparison between these two results in detection of any change points. R statistical software is used in this Journey with sample Sensor data loaded into the Data Science experience cloud..
+IoT Equipment failure prediction involves collecting Sensor values and running Predictive algorithms to predict any impending failure. Core building blocks would include identifying the features or factors contributing to equipment failures. Then configuring a Predictive model to Train the model followed by Scoring the Test data for checking the reliability of the Predictive model. Python 2.0 software is used in this Journey with sample Sensor data loaded into the Data Science experience cloud.
 
 # Author
 By [Krishna Prabu D](https://www.ibm.com/developerworks/community/profiles/html/editMyProfileView.do?lang=en)
 
 # Code  
-* https://github.com/IBM/detect-timeseriesdata-change
+* https://github.com/IBM/iot-predictive-analytics
 
 # Video  
-* https://youtu.be/SKRYaz7nMEs
+* https://youtu.be/coming_soon
 
 # Overview  
 This journey takes you through end to end flow of steps in collating statistics on such Time series data and identify if a Change point has occurred. Core building blocks would include computing Statistical parameters from the Time series data, which compares a Previous dataset of a certain Time range in the past with the Current Series in a recent Time range. Statistical comparison between these two results in detection of any change points. R statistical software is used in this Journey with sample Sensor data loaded into the Data Science experience cloud.
