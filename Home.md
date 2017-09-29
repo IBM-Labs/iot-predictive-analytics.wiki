@@ -13,7 +13,7 @@ Emerging Tech
 Change Point detection involves collating statistics on Time series data and identify if a Change point has occurred. Core building blocks would include computing Statistical parameters from the Time series data, which compares a Previous dataset of a certain Time range in the past with the Current Series in a recent Time range. Statistical comparison between these two results in detection of any change points. R statistical software is used in this Journey with sample Sensor data loaded into the Data Science experience cloud..
 
 # Author
-By [Krishna Prabu D](https://www.ibm.com/developerworks/community/profiles/html/editMyProfileView.do?lang=en), Shikha Maheshwari
+By [Krishna Prabu D](https://www.ibm.com/developerworks/community/profiles/html/editMyProfileView.do?lang=en)
 
 # Code  
 * https://github.com/IBM/detect-timeseriesdata-change
