@@ -13,13 +13,13 @@ Emerging Tech
 IoT Equipment failure prediction involves collecting Sensor values and running Predictive algorithms to predict any impending failure. Core building blocks would include identifying the features or factors contributing to equipment failures. Then configuring a Predictive model to Train the model followed by Scoring the Test data for checking the reliability of the Predictive model. Python 2.0 software is used in this Journey with sample Sensor data loaded into the Data Science experience cloud.
 
 # Author
-By [Krishna Prabu D](https://www.ibm.com/developerworks/community/profiles/html/editMyProfileView.do?lang=en)
+By [Krishna Prabu D](https://www.linkedin.com/in/krishna-prabu-3668725/)
 
 # Code  
 * https://github.com/IBM/iot-predictive-analytics
 
 # Video  
-* https://youtu.be/coming_soon
+* https://youtu.be/k8uPYd3jUFs
 
 # Overview  
 This developer journey is intended for anyone who wants to experiment, learn, enhance and implement a new method for Predicting Equipment failure using IoT Sensor data. Sensors mounted on devices like IoT devices, Automated manufacturing like Robot arms, Process monitoring and Control equipment etc., collect and transmit data on a continuous basis which is Time stamped.
