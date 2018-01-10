@@ -38,13 +38,12 @@ When you have completed this journey, you will understand how to
 7. Rerun experiments by changing the configuration parameters
 
 # Flow  
-1. User signs up for IBM Data Science experience
-2. User loads the sample IoT sensor Time series data to database
-3. A configuration file holds all the key parameters for running the 
-   IoT Time series prediction algorithm
-4. The prediction algorithm written in Python 2.0 Jupyter notebook uses the 
-   Configuration parameters and Sensor data from DB
-5. The outputs of the prediction algorithm is saved in Object storage for consumption
+1.	User signs up for IBM Data Science experience
+2.	User loads the sample IoT sensor Time series data to database
+3.	A configuration file holds all the key parameters for running the IoT Time series prediction algorithm
+4.	The prediction algorithm written in Python 2.0 Jupyter notebook uses the Configuration parameters and Sensor data from DB
+5.	Python Notebook runs on Spark in IBM DSX to ensure performance and scalability
+6.  The outputs of the prediction algorithm is saved in Object storage for consumption
 
 # Included components
 
